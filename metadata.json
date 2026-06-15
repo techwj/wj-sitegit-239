@@ -1,0 +1,69 @@
+{
+  "siteId": "meditation-breathing-practice",
+  "generatedAt": "2026-06-05T17:10:36.108568",
+  "categories": [
+    "beginner-meditation-breathing-practice",
+    "advanced-meditation-breathing-practice",
+    "tips-meditation-breathing-practice",
+    "history-meditation-breathing-practice",
+    "trending-meditation-breathing-practice",
+    "tutorials-meditation-breathing-practice"
+  ],
+  "categoryData": [
+    {
+      "category_slug": "beginner-meditation-breathing-practice",
+      "category_name": "Beginner Meditation Breathing Practice"
+    },
+    {
+      "category_slug": "advanced-meditation-breathing-practice",
+      "category_name": "Advanced Meditation Breathing Practice"
+    },
+    {
+      "category_slug": "tips-meditation-breathing-practice",
+      "category_name": "Meditation Breathing Practice Tips"
+    },
+    {
+      "category_slug": "history-meditation-breathing-practice",
+      "category_name": "Meditation Breathing Practice History"
+    },
+    {
+      "category_slug": "trending-meditation-breathing-practice",
+      "category_name": "Trending Meditation Breathing Practice"
+    },
+    {
+      "category_slug": "tutorials-meditation-breathing-practice",
+      "category_name": "Meditation Breathing Practice Tutorials"
+    }
+  ],
+  "articleCount": 108,
+  "design": {
+    "site_id": "meditation-breathing-practice",
+    "color_scheme": {
+      "name": "Warm Orange",
+      "primary": "#c2410c",
+      "secondary": "#f97316",
+      "accent": "#fdba74",
+      "background": "#fff7ed",
+      "text": "#7c2d12",
+      "light": "#ffedd5"
+    },
+    "font": {
+      "name": "Playfair Display",
+      "family": "'Playfair Display', serif",
+      "import": "@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Source+Sans+Pro:wght@400;600&display=swap');"
+    },
+    "layout": "sidebar-right",
+    "border_radius": "24px",
+    "box_shadow": "0 4px 6px -1px rgba(0,0,0,0.1), 0 2px 4px -1px rgba(0,0,0,0.06)",
+    "article_card_style": "masonry",
+    "header_style": "sticky",
+    "footer_style": "standard",
+    "modules": [
+      "featured-section",
+      "about-widget",
+      "category-highlights"
+    ],
+    "site_title": "Meditation Breathing Practice Central",
+    "articles_per_row": 1
+  }
+}
